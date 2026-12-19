@@ -16,7 +16,7 @@ def fetch(url, lang):
 
 
 def main(argv=None):
-    p = argparse.ArgumentParser(prog="yt2md", description="YouTube URL to a clean Markdown transcript.")
+    p = argparse.ArgumentParser(prog="tubescribe", description="YouTube URL to a clean Markdown transcript.")
     p.add_argument("url")
     p.add_argument("-l", "--lang", default="en", help="caption language (default: en)")
     p.add_argument("-t", "--timestamps", type=int, default=0, metavar="N",
@@ -26,9 +26,9 @@ def main(argv=None):
     try:
         info, kind, name, vtt = fetch(a.url, a.lang)
     except LookupError as e:
-        sys.exit(f"yt2md: {e}")
+        sys.exit(f"tubescribe: {e}")
     except Exception as e:  # yt-dlp raises its own DownloadError
-        sys.exit(f"yt2md: {e}")
+        sys.exit(f"tubescribe: {e}")
     md = render(info, paragraphs(parse_vtt(vtt), every=a.timestamps), kind, name, a.timestamps > 0)
     if a.output:
         with open(a.output, "w", encoding="utf-8") as f:

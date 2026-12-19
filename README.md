@@ -1,4 +1,4 @@
-# yt2md
+# tubescribe
 
 Give it a YouTube URL, get a clean Markdown transcript: title, channel and date header,
 paragraphs instead of caption fragments, and optional timestamps that link back to the
@@ -16,7 +16,7 @@ What it does with the captions:
 Python 3.9+.
 
 ```bash
-pip install git+https://github.com/<owner>/yt2md
+pip install git+https://github.com/<owner>/tubescribe
 # or from a clone
 pip install .
 ```
@@ -25,13 +25,13 @@ pip install .
 
 ```bash
 # 1. transcript to the terminal
-yt2md "https://www.youtube.com/watch?v=VIDEO_ID"
+tubescribe "https://www.youtube.com/watch?v=VIDEO_ID"
 
 # 2. save to a file, with a timestamped link every 60 seconds
-yt2md "https://youtu.be/VIDEO_ID" -t 60 -o notes.md
+tubescribe "https://youtu.be/VIDEO_ID" -t 60 -o notes.md
 
 # 3. another language (manual captions first, then auto)
-yt2md "https://www.youtube.com/watch?v=VIDEO_ID" --lang fr
+tubescribe "https://www.youtube.com/watch?v=VIDEO_ID" --lang fr
 ```
 
 If the language is missing, it lists the languages the video does have.

@@ -2,8 +2,8 @@ import pathlib
 
 import pytest
 
-from yt2md import cli
-from yt2md.core import fmt_time, paragraphs, parse_vtt, pick_track, render
+from tubescribe import cli
+from tubescribe.core import fmt_time, paragraphs, parse_vtt, pick_track, render
 
 VTT = (pathlib.Path(__file__).parent / "fixture.vtt").read_text()
 INFO = {"id": "abc", "title": "Demo", "channel": "Chan", "upload_date": "20240102",
