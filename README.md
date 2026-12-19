@@ -13,7 +13,7 @@ What it does with the captions:
 
 ## Install
 
-Python 3.9+.
+Python 3.10+.
 
 ```bash
 pip install git+https://github.com/KaremBenChikha/tubescribe
