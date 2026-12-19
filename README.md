@@ -16,7 +16,7 @@ What it does with the captions:
 Python 3.9+.
 
 ```bash
-pip install git+https://github.com/<owner>/tubescribe
+pip install git+https://github.com/KaremBenChikha/tubescribe
 # or from a clone
 pip install .
 ```
